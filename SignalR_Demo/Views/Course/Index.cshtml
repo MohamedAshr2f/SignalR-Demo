@@ -1,0 +1,106 @@
+﻿@model IEnumerable<Courses>
+
+@{
+    ViewData["Title"] = "All Courses";
+}
+
+<div class="container mt-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="fw-bold mb-0">
+            <i class="bi bi-journal-text me-2 text-primary"></i> Courses
+        </h3>
+        <a asp-action="Create" class="btn btn-primary">
+            <i class="bi bi-plus-circle me-1"></i> Add New Course
+        </a>
+    </div>
+
+    <div id="emptyCourseAlert" class="alert alert-info text-center py-4">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-primary">
+                        <tr>
+                            <th style="width: 60px;">#</th>
+                            <th>Name</th>
+                            <th>Description</th>
+                            <th style="width: 160px;" class="text-center">Actions</th>
+                        </tr>
+                    </thead>
+                <tbody id="courseTableBody">
+                        @foreach (var course in Model)
+                        {
+                            <tr>
+                                <td class="text-muted">@course.Id</td>
+                                <td class="fw-semibold">@course.Name</td>
+                                <td class="text-muted">@course.Description</td>
+                                <td class="text-center">
+                                    <a asp-action="Edit" asp-route-id="@course.Id"
+                                       class="btn btn-sm btn-outline-warning me-1" title="Edit">
+                                        <i class="bi bi-pencil"></i>
+                                    </a>
+                                    <a asp-action="Details" asp-route-id="@course.Id"
+                                       class="btn btn-sm btn-outline-info me-1" title="Details">
+                                        <i class="bi bi-eye"></i>
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@course.Id"
+                                       class="btn btn-sm btn-outline-danger" title="Delete">
+                                        <i class="bi bi-trash"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    
+
+</div>
+
+@section Scripts {
+    <script src="~/lib/microsoft/signalr/dist/browser/signalr.min.js"></script>
+    <script>
+            const connection = new signalR.HubConnectionBuilder()
+                .withUrl("/courseHub")
+                .withAutomaticReconnect()
+                .build();
+                connection.start()
+            // Listen for new course broadcast from server
+            connection.on("CourseAdded", function (id, name, description) {
+               
+        
+                          // Append the new row to the table body
+                const tableBody = document.getElementById("courseTableBody");
+                const newRow = `
+                    <tr id="course-row-${id}" class="table-success">
+                        <td class="text-muted">${id}</td>
+                        <td class="fw-semibold">${name}</td>
+                        <td class="text-muted">${description}</td>
+                        <td class="text-center">
+                            <a href="/Courses/Edit/${id}" class="btn btn-sm btn-outline-warning me-1" title="Edit">
+                                <i class="bi bi-pencil"></i>
+                            </a>
+                            <a href="/Courses/Details/${id}" class="btn btn-sm btn-outline-info me-1" title="Details">
+                                <i class="bi bi-eye"></i>
+                            </a>
+                            <a href="/Courses/Delete/${id}" class="btn btn-sm btn-outline-danger" title="Delete">
+                                <i class="bi bi-trash"></i>
+                            </a>
+                        </td>
+                    </tr>`;
+                    
+
+                tableBody.insertAdjacentHTML("beforeend", newRow);
+
+                // Fade out the green highlight after 6 seconds
+                setTimeout(() => {
+                    const row = document.getElementById(`course-row-${id}`);
+                    if (row) row.classList.remove("table-success");
+                }, 6000);
+
+                });
+    
+
+    </script>
+
+}

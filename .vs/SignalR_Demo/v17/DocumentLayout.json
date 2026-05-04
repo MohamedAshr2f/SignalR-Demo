@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\.Net\\12. SignalR\\SignalR_Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|g:\\.net\\12. signalr\\signalr_demo\\signalr_demo\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|solutionrelative:signalr_demo\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|g:\\.net\\12. signalr\\signalr_demo\\signalr_demo\\views\\course\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|solutionrelative:signalr_demo\\views\\course\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|g:\\.net\\12. signalr\\signalr_demo\\signalr_demo\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|solutionrelative:signalr_demo\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|g:\\.net\\12. signalr\\signalr_demo\\signalr_demo\\models\\coursehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFC6CE5C-F820-4CD1-92AE-0F7473F73300}|SignalR_Demo\\SignalR_Demo.csproj|solutionrelative:signalr_demo\\models\\coursehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "SignalR_Demo\\Controllers\\CourseController.cs",
+              "ToolTip": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "SignalR_Demo\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:44:27.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "add.cshtml",
+              "DocumentMoniker": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Views\\Course\\add.cshtml",
+              "RelativeDocumentMoniker": "SignalR_Demo\\Views\\Course\\add.cshtml",
+              "ToolTip": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Views\\Course\\add.cshtml",
+              "RelativeToolTip": "SignalR_Demo\\Views\\Course\\add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T13:21:10.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CourseHub.cs",
+              "DocumentMoniker": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Models\\CourseHub.cs",
+              "RelativeDocumentMoniker": "SignalR_Demo\\Models\\CourseHub.cs",
+              "ToolTip": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Models\\CourseHub.cs",
+              "RelativeToolTip": "SignalR_Demo\\Models\\CourseHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T12:56:29.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Views\\Course\\Index.cshtml",
+              "RelativeDocumentMoniker": "SignalR_Demo\\Views\\Course\\Index.cshtml",
+              "ToolTip": "G:\\.Net\\12. SignalR\\SignalR_Demo\\SignalR_Demo\\Views\\Course\\Index.cshtml",
+              "RelativeToolTip": "SignalR_Demo\\Views\\Course\\Index.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAF4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-03T12:35:32.34Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
